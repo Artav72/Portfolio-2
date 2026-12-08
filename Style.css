@@ -1,0 +1,291 @@
+/* ==========================
+   Global Styles
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background:linear-gradient(
+        135deg,
+        #050B18 0%,
+        #0A192F 50%,
+        #000000 100%
+    );
+    color:white;
+    min-height:100vh;
+    line-height:1.7;
+}
+
+/* ==========================
+   Navigation
+========================== */
+
+header{
+    background:#081424;
+    box-shadow:0 2px 15px rgba(0,180,255,.2);
+}
+
+nav{
+    max-width:1200px;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px;
+}
+
+.logo{
+    color:#00B4FF;
+    font-size:1.8rem;
+    font-weight:700;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:15px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    padding:10px 16px;
+    border-radius:8px;
+    transition:.3s ease;
+}
+
+nav ul li a:hover{
+    background:#00B4FF;
+    color:white;
+    box-shadow:0 0 15px rgba(0,180,255,.5);
+}
+
+/* ==========================
+   General Page Content
+========================== */
+
+.content{
+    max-width:1000px;
+    margin:auto;
+    padding:60px 25px;
+}
+
+.content h1{
+    color:#00B4FF;
+    font-size:3rem;
+    margin-bottom:15px;
+}
+
+.content h2{
+    color:#00B4FF;
+    margin-bottom:25px;
+    font-size:2.2rem;
+}
+
+.content h3{
+    color:#d9d9d9;
+    margin-bottom:20px;
+    font-size:1.4rem;
+}
+
+.content p{
+    margin-bottom:20px;
+}
+
+/* ==========================
+   Cards
+========================== */
+
+.card{
+    background:rgba(255,255,255,.05);
+    border-left:4px solid #00B4FF;
+    border-radius:12px;
+    padding:25px;
+    margin-bottom:25px;
+    transition:.3s ease;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 0 20px rgba(0,180,255,.25);
+}
+
+/* ==========================
+   Buttons
+========================== */
+
+.btn{
+    display:inline-block;
+    text-decoration:none;
+    background:#0078D4;
+    color:white;
+    padding:14px 28px;
+    border-radius:10px;
+    font-weight:600;
+    transition:.3s ease;
+}
+
+.btn:hover{
+    background:#00B4FF;
+    transform:translateY(-3px);
+}
+
+/* ==========================
+   Skills
+========================== */
+
+.skills-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.skill-card{
+    background:rgba(255,255,255,.05);
+    border:1px solid rgba(0,180,255,.3);
+    border-radius:12px;
+    padding:20px;
+    transition:.3s ease;
+}
+
+.skill-card:hover{
+    transform:translateY(-6px);
+    box-shadow:0 0 20px rgba(0,180,255,.25);
+}
+
+.skill-card h3{
+    color:#00B4FF;
+    margin-bottom:10px;
+}
+
+/* ==========================
+   Lists
+========================== */
+
+ul{
+    padding-left:25px;
+}
+
+li{
+    margin-bottom:10px;
+}
+
+/* ==========================
+   Contact Form
+========================== */
+
+.contact-form{
+    margin-top:20px;
+}
+
+.contact-form label{
+    display:block;
+    margin-top:15px;
+    margin-bottom:5px;
+    color:#00B4FF;
+    font-weight:600;
+}
+
+.contact-form input,
+.contact-form textarea{
+    width:100%;
+    padding:12px;
+    background:rgba(255,255,255,.08);
+    border:1px solid rgba(0,180,255,.35);
+    border-radius:10px;
+    color:white;
+    font-size:1rem;
+}
+
+.contact-form textarea{
+    resize:vertical;
+    min-height:150px;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus{
+    outline:none;
+    border-color:#00B4FF;
+    box-shadow:0 0 12px rgba(0,180,255,.4);
+}
+
+.contact-form button{
+    margin-top:20px;
+    border:none;
+    cursor:pointer;
+}
+
+/* ==========================
+   Footer
+========================== */
+
+footer{
+    text-align:center;
+    background:black;
+    color:#bdbdbd;
+    padding:30px;
+    margin-top:50px;
+}
+
+/* ==========================
+   Scrollbar
+========================== */
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#050B18;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#00B4FF;
+    border-radius:10px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+    background:#0078D4;
+}
+
+/* ==========================
+   Mobile Responsive
+========================== */
+
+@media(max-width:768px){
+
+    nav{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    nav ul{
+        flex-direction:column;
+        margin-top:15px;
+    }
+
+    .content h1{
+        font-size:2.5rem;
+    }
+
+    .content h2{
+        font-size:1.8rem;
+    }
+
+    .content h3{
+        font-size:1.1rem;
+    }
+
+    .content{
+        padding:40px 20px;
+    }
+}
